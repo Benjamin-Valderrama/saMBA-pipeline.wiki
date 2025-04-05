@@ -12,9 +12,9 @@ If you use this code, please cite the following work:
 # Index
 1. [Motivation to build the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#1-motivation-to-build-the-pipeline)
 2. [Description of the workflow](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#2-description-of-the-workflow)
-3. [How to use the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#2-description-of-the-workflow)
-4. [Run a demo](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#2-description-of-the-workflow)
-5. [Outputs description](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#2-description-of-the-workflow)
+3. [How to use the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#3-how-to-use-the-pipeline)
+4. [Run a demo](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#4-run-a-demo)
+5. [Outputs description](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#5-outputs-description)
 
 # 1. Motivation to build the pipeline
 
