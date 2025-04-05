@@ -1,13 +1,7 @@
 # Overview 
-This pipeline was used to create the **S**outh **A**merican **M**icro**B**iome **A**rchive (saMBA), however it can be deployed to generate archives for other neglected world regions, or to facilitate the analyse of individual 16s microbiome dataset. The pipeline allows users to go from download of rawdata and metadata from the [INSDC](https://www.insdc.org/) to the generation of microbiome count tables at ASV- and genus-level of resolution.
+This pipeline was used to create the **S**outh **A**merican **M**icro**B**iome **A**rchive (saMBA), however it can be deployed to generate archives for other neglected world regions. The pipeline allows users to go download rawdata and metadata from [INSDC](https://www.insdc.org/), to analyse each project, and to consolidate all projects into archive-level outputs.
 
 [[ADD FIGURE TO SHOW THE USAGE OF THE TREE MAJOR MODULES IMPLEMENTED]]
-
-# Citation
-
-If you use this code, please cite the following work:
-
-> TBD; preprint
 
 # Index
 1. [Motivation to build the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#1-motivation-to-build-the-pipeline)
@@ -101,3 +95,9 @@ archive/                             # Output folder provided to samba.sh
 |
 |-- consolidated/                    # Archive-level consolidated outputs
 ```
+
+# Citation
+
+If you use this code, please cite the following work:
+
+> TBD; preprint
