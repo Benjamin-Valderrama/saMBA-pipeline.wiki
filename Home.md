@@ -9,6 +9,7 @@ This pipeline was used to create the **S**outh **A**merican **M**icro**B**iome *
 3. [How to use the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#3-how-to-use-the-pipeline)
 4. [Run a demo](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#4-run-a-demo)
 5. [Outputs description](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#5-outputs-description)
+6. [Cite this work](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#6-cite-this-work)
 
 # 1. Motivation to build the pipeline
 
@@ -96,7 +97,7 @@ archive/                             # Output folder provided to samba.sh
 |-- consolidated/                    # Archive-level consolidated outputs
 ```
 
-# Citation
+# 6. Cite this work
 
 If you use this code, please cite the following work:
 
