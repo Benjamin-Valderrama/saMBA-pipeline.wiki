@@ -1,7 +1,7 @@
 # Overview 
 This pipeline was used to create the **S**outh **A**merican **M**icro**B**iome **A**rchive (saMBA), however it can be deployed to generate archives for other neglected world regions. The pipeline allows users to go download rawdata and metadata from [INSDC](https://www.insdc.org/), to analyse each project, and to consolidate all projects into archive-level outputs.
 
-[[ADD FIGURE TO SHOW THE USAGE OF THE TREE MAJOR MODULES IMPLEMENTED]]
+[[ADD FIGURE TO SHOW THE USAGE OF THE THREE MAJOR MODULES IMPLEMENTED]]
 
 # Index
 1. [Motivation to build the pipeline](https://github.com/Benjamin-Valderrama/saMBA-pipeline/wiki#1-motivation-to-build-the-pipeline)
